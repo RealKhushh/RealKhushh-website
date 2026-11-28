@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khushh — Personal Website</title>
+  <meta name="description" content="Personal website of Khushh. Projects, ideas, experiments and things I'm building.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <body>
+  <canvas id="particles"></canvas>
+  <div class="topbar">
+    <a href="#home" class="brand">Khushh<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      ☰
+    </button>
+
+    <nav id="navMenu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#upcoming">Upcoming</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="status">
+        <span class="status-dot"></span>
+        Student · Creator · Developer
+      </div>
+
+      <h1>Hey, I'm <span>Khushh.</span></h1>
+
+      <p class="hero-description">
+        I explore technology, build projects, experiment with ideas,
+        and learn new things along the way.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="button button-primary">Explore my projects ↗</a>
+        <a href="#about" class="button button-secondary">About me</a>
+      </div>
+
+      <div class="hero-note">
+        <span>Currently learning</span>
+        <span class="note-divider">/</span>
+        <span>AI · Python · Web Development</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-heading">
+        <span class="section-number">01 / ABOUT</span>
+        <h2>A little about me</h2>
+      </div>
+
+      <div class="about-content">
+        <p>
+          I'm a student interested in technology, creativity, computers,
+          and making things of my own.
+        </p>
+
+        <p>
+          I enjoy exploring how things work, learning new skills, and turning
+          ideas into real projects. I am still learning, and this website is
+          where I document some of that journey.
+        </p>
+
+        <button class="text-button" id="aboutMoreBtn">
+          Show more +
+        </button>
+
+        <div class="about-extra hidden" id="aboutExtra">
+          <p>
+            My interests include AI, coding, gaming, technology,
+            creative projects and experimenting with ideas that could
+            become something useful.
+          </p>
+          <p>
+            This website will keep growing as I learn and build more.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <span class="section-number">02 / PROJECTS</span>
+        <h2>Things I'm building</h2>
+        <p>Projects I've started, created or am currently working on.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card featured">
+          <div class="project-top">
+            <span class="project-index">PROJECT 01</span>
+            <span class="project-status status-building">In development</span>
+          </div>
+
+          <div class="project-icon">✳</div>
+
+          <h3>Kairo AI</h3>
+
+          <p>
+            An AI assistant designed to help students learn, understand
+            concepts, prepare for exams, practice coding and explore ideas.
+          </p>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>AI</span>
+          </div>
+
+          <a href="#contact" class="project-link">Project details ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-index">PROJECT 02</span>
+            <span class="project-status status-planned">Experiment</span>
+          </div>
+
+          <div class="project-icon">⌘</div>
+
+          <h3>Personal Website</h3>
+
+          <p>
+            This website. A personal space to share my work, projects,
+            upcoming plans, ideas and creations.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <a href="#home" class="project-link">You're viewing it ↗</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-index">PROJECT 03</span>
+            <span class="project-status status-planned">Planned</span>
+          </div>
+
+          <div class="project-icon">◇</div>
+
+          <h3>More coming soon</h3>
+
+          <p>
+            More experiments, creative builds and projects will be added
+            here as I start working on them.
+          </p>
+
+          <div class="tags">
+            <span>Experiments</span>
+            <span>Learning</span>
+          </div>
+
+          <a href="#upcoming" class="project-link">See upcoming projects ↗</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- UPCOMING -->
+    <section id="upcoming" class="section">
+      <div class="section-heading">
+        <span class="section-number">03 / UPCOMING</span>
+        <h2>What's next?</h2>
+        <p>Things I want to build or explore in the future.</p>
+      </div>
+
+      <div class="list-card">
+        <div class="list-item">
+          <span class="list-number">01</span>
+          <div>
+            <h3>Kairo AI — Online</h3>
+            <p>Make Kairo accessible through a website from different devices.</p>
+          </div>
+          <span class="list-state">Planned</span>
+        </div>
+
+        <div class="list-item">
+          <span class="list-number">02</span>
+          <div>
+            <h3>New coding experiments</h3>
+            <p>Explore new ideas and create small useful applications.</p>
+          </div>
+          <span class="list-state">Exploring</span>
+        </div>
+
+        <div class="list-item">
+          <span class="list-number">03</span>
+          <div>
+            <h3>Future projects</h3>
+            <p>More ideas will be added as I discover and learn new things.</p>
+          </div>
+          <span class="list-state">Unknown</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- IDEAS -->
+    <section id="ideas" class="section">
+      <div class="section-heading">
+        <span class="section-number">04 / IDEAS</span>
+        <h2>Ideas & thoughts</h2>
+        <p>Not everything starts as a project. Some things start as an idea.</p>
+      </div>
+
+      <div class="ideas-grid">
+        <article class="idea-card">
+          <span class="idea-label">IDEA 01</span>
+          <h3>Useful tools for students</h3>
+          <p>Simple tools that make studying, revision and everyday school tasks easier.</p>
+        </article>
+
+        <article class="idea-card">
+          <span class="idea-label">IDEA 02</span>
+          <h3>Small software experiments</h3>
+          <p>Build small applications just to learn, test concepts and understand technology.</p>
+        </article>
+
+        <article class="idea-card">
+          <span class="idea-label">IDEA 03</span>
+          <h3>Something new</h3>
+          <p>Ideas change. This section will grow with whatever I think of next.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section id="showcase" class="section">
+      <div class="section-heading">
+        <span class="section-number">05 / SHOWCASE</span>
+        <h2>My showcase</h2>
+        <p>A place for screenshots, creations, projects and things worth sharing.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <article class="showcase-card">
+          <div class="showcase-placeholder">
+            <span>01</span>
+            <span>KAΙRO AI</span>
+          </div>
+          <h3>Kairo AI Interface</h3>
+          <p>The first version of my student AI assistant.</p>
+        </article>
+
+        <article class="showcase-card">
+          <div class="showcase-placeholder placeholder-two">
+            <span>02</span>
+            <span>WEB</span>
+          </div>
+          <h3>Personal Website</h3>
+          <p>My personal website design and development.</p>
+        </article>
+
+        <article class="showcase-card">
+          <div class="showcase-placeholder placeholder-three">
+            <span>03</span>
+            <span>COMING SOON</span>
+          </div>
+          <h3>More creations</h3>
+          <p>New things will appear here over time.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <span class="section-number">06 / CONTACT</span>
+        <h2>Get in touch</h2>
+      </div>
+
+      <p class="contact-text">
+        Want to talk about projects, ideas, technology or something interesting?
+      </p>
+
+      <div class="contact-links">
+        <!-- Replace these with your real links later -->
+        <a href="#" class="contact-link">Instagram ↗</a>
+        <a href="#" class="contact-link">GitHub ↗</a>
+        <a href="#" class="contact-link">YouTube ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="brand">Khushh<span>.</span></a>
+    <p>Built with curiosity.</p>
+    <span>© <span id="year"></span> Khushh</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
